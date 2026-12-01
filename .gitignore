@@ -1,0 +1,8 @@
+config.json
+.env
+.env.*
+!.env.example
+.deepeval/
+.ipynb_checkpoints/
+__pycache__/
+.venv*/
